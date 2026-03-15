@@ -2,7 +2,7 @@
 Repo for CarCare car info only
 Spring Boot microservice for vehicle management.
 
-## Endpoints (Swagger: localhost:8080)
+## Endpoints (Swagger: localhost:8081)
 - POST /cars - Register new car
 - GET /cars/{id} - View car details
 - GET /cars - List all cars
